@@ -15,10 +15,13 @@ return new class extends Migration
     {
         Schema::create('krs_detail', function (Blueprint $table) {
             $table->id();
-            $table->unsignedBigInteger('kode_krs');
-            $table->unsignedBigInteger('kode_kelas');
+            $table->unsignedBigInteger('kode_id');
+            $table->foreign('krs_id')->references('id')->on('table_krs')->onDelete('cascade');
+
+            $table->unsignedBigInteger('kelas_id');
+            $table->foreign('krs_id')->references('id')->on('table_krs')->onDelete('cascade');
+
             $table->enum('status',['pending','approves','partial','declined']);
-            $table->integer('total_sks');
             $table->timestamps();
         });
     }

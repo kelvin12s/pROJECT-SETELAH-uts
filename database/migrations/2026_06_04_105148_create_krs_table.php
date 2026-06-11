@@ -16,6 +16,8 @@ return new class extends Migration
         Schema::create('krs', function (Blueprint $table) {
             $table->id();
             $table->unsignedBigInteger('kode_mahasiswa');
+            $table->foreign('kode_mahasiswa')->references('id')->on('table_mahasiswa')->onDelete('cascade');
+
             $table->string('tahun_ajaran');
             $table->enum('semester',['ganjil','genap']);
             $table->enum('status',['pending','approved','partial'.'declined']);

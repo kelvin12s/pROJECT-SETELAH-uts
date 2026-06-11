@@ -38,12 +38,12 @@
             <tr>
                 <td>Tempat Lahir</td>
                 <td>:</td>
-                <td><input type="text" name="tempat_Lahir"></td>
+                <td><input type="text" name="tempat_lahir"></td>
             </tr>
             <tr>
                 <td>Tanggal Lahir Lahir</td>
                 <td>:</td>
-                <td><input type="date" name="tanggal_Lahir"></td>
+                <td><input type="date" name="tanggal_lahir"></td>
             </tr>
             <tr>
                 <td>Alamat</td>
